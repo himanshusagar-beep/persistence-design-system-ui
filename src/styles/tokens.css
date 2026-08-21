@@ -1,0 +1,97 @@
+:root {
+  color-scheme: light;
+
+  --ps-color-purple-25: #fbfaff;
+  --ps-color-purple-50: #f5f2ff;
+  --ps-color-purple-100: #ede5ff;
+  --ps-color-purple-200: #dbceff;
+  --ps-color-purple-300: #bda7ff;
+  --ps-color-purple-400: #9670ff;
+  --ps-color-purple-500: #713cf0;
+  --ps-color-purple-600: #5925dc;
+  --ps-color-purple-700: #4619b7;
+  --ps-color-purple-800: #35178a;
+  --ps-color-purple-900: #281466;
+
+  --ps-color-neutral-0: #ffffff;
+  --ps-color-neutral-25: #fcfcfd;
+  --ps-color-neutral-50: #f9fafb;
+  --ps-color-neutral-100: #f2f4f7;
+  --ps-color-neutral-200: #e4e7ec;
+  --ps-color-neutral-300: #d0d5dd;
+  --ps-color-neutral-400: #98a2b3;
+  --ps-color-neutral-500: #667085;
+  --ps-color-neutral-600: #475467;
+  --ps-color-neutral-700: #344054;
+  --ps-color-neutral-800: #1d2939;
+  --ps-color-neutral-900: #101828;
+  --ps-color-neutral-950: #0a0a0a;
+
+  --ps-color-success-50: #ecfdf3;
+  --ps-color-success-600: #079455;
+  --ps-color-warning-50: #fffaeb;
+  --ps-color-warning-700: #b54708;
+  --ps-color-danger-50: #fef3f2;
+  --ps-color-danger-600: #d92d20;
+  --ps-color-info-50: #eff8ff;
+  --ps-color-info-600: #1570ef;
+
+  --ps-surface-canvas: #f7f7f7;
+  --ps-surface-raised: #ffffff;
+  --ps-surface-brand: var(--ps-color-purple-600);
+  --ps-text-primary: var(--ps-color-neutral-900);
+  --ps-text-secondary: var(--ps-color-neutral-600);
+  --ps-text-muted: var(--ps-color-neutral-500);
+  --ps-text-inverse: #ffffff;
+  --ps-border-subtle: rgba(16, 24, 40, 0.1);
+  --ps-border-default: var(--ps-color-neutral-300);
+  --ps-focus-ring: #8f6fff;
+
+  --ps-font-sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ps-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --ps-font-size-xs: 0.75rem;
+  --ps-font-size-sm: 0.875rem;
+  --ps-font-size-md: 1rem;
+  --ps-font-size-lg: 1.125rem;
+  --ps-font-size-xl: 1.25rem;
+  --ps-font-size-2xl: 1.5rem;
+  --ps-font-size-3xl: 2rem;
+  --ps-font-size-4xl: clamp(2.25rem, 5vw, 4.5rem);
+  --ps-line-tight: 1.15;
+  --ps-line-body: 1.55;
+
+  --ps-space-1: 0.25rem;
+  --ps-space-2: 0.5rem;
+  --ps-space-3: 0.75rem;
+  --ps-space-4: 1rem;
+  --ps-space-5: 1.25rem;
+  --ps-space-6: 1.5rem;
+  --ps-space-8: 2rem;
+  --ps-space-10: 2.5rem;
+  --ps-space-12: 3rem;
+  --ps-space-16: 4rem;
+  --ps-space-20: 5rem;
+
+  --ps-radius-sm: 0.5rem;
+  --ps-radius-md: 0.75rem;
+  --ps-radius-lg: 1rem;
+  --ps-radius-xl: 1.5rem;
+  --ps-radius-pill: 999px;
+
+  --ps-shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --ps-shadow-sm: 0 2px 8px rgba(16, 24, 40, 0.08);
+  --ps-shadow-md: 0 12px 28px rgba(16, 24, 40, 0.12);
+  --ps-shadow-brand: 0 20px 60px rgba(89, 37, 220, 0.18);
+
+  --ps-duration-fast: 120ms;
+  --ps-duration-base: 200ms;
+  --ps-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ps-content-max: 1200px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ps-duration-fast: 1ms;
+    --ps-duration-base: 1ms;
+  }
+}
