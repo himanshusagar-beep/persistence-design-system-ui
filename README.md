@@ -2,6 +2,10 @@
 
 An accessible React and CSS design system derived from the audited **Design** page of the Persistence Figma file. It turns the strongest visual and product patterns into a maintainable foundation for voice AI, onboarding, deployment and operations interfaces.
 
+## Complete Figma source
+
+Every page and embedded asset from the original Figma document is preserved in the [complete Figma archive](docs/FULL-FIGMA-ARCHIVE.md). The 1.5 GB `.fig` source is distributed as a GitHub Release asset because it exceeds the normal Git repository file limit.
+
 ## Included
 
 - Semantic color, spacing, typography, radius, shadow and motion tokens
@@ -66,4 +70,4 @@ export function Example() {
 4. **Accessible by default** — semantic HTML, visible focus, useful labels and reduced-motion support are baseline requirements.
 5. **One canonical component** — avoid scaled duplicates and unnamed variations.
 
-See [Foundations](docs/FOUNDATIONS.md), [Accessibility](docs/ACCESSIBILITY.md), [Figma coverage](docs/FIGMA-COVERAGE.md), and [Contributing](CONTRIBUTING.md).
+See [Foundations](docs/FOUNDATIONS.md), [Accessibility](docs/ACCESSIBILITY.md), [Figma coverage](docs/FIGMA-COVERAGE.md), [Full Figma archive](docs/FULL-FIGMA-ARCHIVE.md), and [Contributing](CONTRIBUTING.md).
