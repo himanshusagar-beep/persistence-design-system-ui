@@ -13,6 +13,7 @@ An accessible React and CSS design system derived from the audited **Design** pa
 - Component accessibility tests
 - Responsive live documentation site
 - GitHub Actions CI
+- A [Figma coverage inventory](docs/FIGMA-COVERAGE.md) mapping every audited reusable element to its canonical implementation
 
 ## Quick start
 
@@ -65,4 +66,4 @@ export function Example() {
 4. **Accessible by default** — semantic HTML, visible focus, useful labels and reduced-motion support are baseline requirements.
 5. **One canonical component** — avoid scaled duplicates and unnamed variations.
 
-See [Foundations](docs/FOUNDATIONS.md), [Accessibility](docs/ACCESSIBILITY.md), and [Contributing](CONTRIBUTING.md).
+See [Foundations](docs/FOUNDATIONS.md), [Accessibility](docs/ACCESSIBILITY.md), [Figma coverage](docs/FIGMA-COVERAGE.md), and [Contributing](CONTRIBUTING.md).

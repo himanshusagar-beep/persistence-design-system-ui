@@ -1,4 +1,4 @@
-import { Badge, Button, Card, Field, Logo, Logomark, MetricCard, Progress, Select, SideNav, VoiceCallPanel } from './design-system';
+import { AgentSelector, AttributionPanel, Badge, Button, Card, ComplianceStrip, Field, IndustryTile, InvestorStrip, LinkedInCover, Logo, LogoTreatment, Logomark, MetricCard, NavigationGroupCard, ProfileSetupPanel, Progress, RoleSetupPanel, Select, SideNav, SignInPanel, TrustStrip, VoiceCallPanel } from './design-system';
 
 const swatches = [
   ['Purple 600', '#5925dc', '#fff'], ['Purple 100', '#ede5ff', '#281466'], ['Canvas', '#f7f7f7', '#101828'],
@@ -23,7 +23,7 @@ export function App() {
       <header className="docs-topbar">
         <Logo />
         <nav className="docs-nav" aria-label="Documentation">
-          <a href="#foundations">Foundations</a><a href="#components">Components</a><a href="#patterns">Patterns</a><a href="#dashboard">Product</a>
+          <a href="#foundations">Foundations</a><a href="#components">Components</a><a href="#onboarding">Onboarding</a><a href="#patterns">Patterns</a><a href="#dashboard">Product</a>
         </nav>
         <a href="https://github.com/himanshusagar-beep/persistence-design-system-ui"><Button variant="secondary" size="sm">GitHub</Button></a>
       </header>
@@ -55,9 +55,32 @@ export function App() {
           <div className="showcase"><span className="showcase-label">Metric cards</span><div className="grid"><MetricCard label="Live calls" value="36" delta="Live now" /><MetricCard label="Answer rate" value="98.1%" delta="↑ 1.2% vs last day" /><MetricCard label="End-to-end latency" value="1.2 sec" delta="Within target" tone="neutral" /></div></div>
         </section>
 
+        <section className="section" id="onboarding">
+          <div className="section-head"><div><span className="eyebrow">Auth & onboarding</span><h2>The complete first-run journey</h2><p>Canonical versions of the sign-in, account creation, personal details, role selection and attribution elements found in Figma.</p></div></div>
+          <div className="grid"><SignInPanel /><SignInPanel mode="signup" /></div>
+          <div className="grid" style={{ marginTop: '1rem' }}><ProfileSetupPanel /><RoleSetupPanel /><AttributionPanel /></div>
+        </section>
+
         <section className="section" id="patterns">
           <div className="section-head"><div><span className="eyebrow">Patterns</span><h2>Voice interaction states</h2><p>A completed state model for the helper flow, with room for transcripts and clear, labelled controls.</p></div></div>
           <div className="grid"><VoiceCallPanel state="ready" /><VoiceCallPanel state="active" /><VoiceCallPanel state="complete" /></div>
+          <div className="section-head" style={{ marginTop: '4rem' }}><div><span className="eyebrow">Navigation groups</span><h2>One model, four product areas</h2></div></div>
+          <div className="grid"><NavigationGroupCard group="Build" /><NavigationGroupCard group="Deploy" /><NavigationGroupCard group="Monitor" /><NavigationGroupCard group="System" /></div>
+          <div className="section-head" style={{ marginTop: '4rem' }}><div><span className="eyebrow">Agent and industry selection</span><h2>Human, contextual choices</h2></div></div>
+          <div className="grid"><AgentSelector /><div className="showcase"><span className="showcase-label">Industry states</span><div className="row"><IndustryTile industry="Healthcare" selected /><IndustryTile industry="Insurance" /></div></div></div>
+        </section>
+
+        <section className="section" id="trust">
+          <div className="section-head"><div><span className="eyebrow">Trust system</span><h2>Customers, compliance and backing</h2><p>Reusable, responsive strips replace the unbounded logo rows and badge artwork in the source board.</p></div></div>
+          <div className="showcase"><span className="showcase-label">Customer trust</span><TrustStrip /></div>
+          <div className="showcase"><span className="showcase-label">Security and compliance</span><ComplianceStrip /></div>
+          <div className="showcase"><span className="showcase-label">Investor backing</span><InvestorStrip /></div>
+        </section>
+
+        <section className="section" id="brand-assets">
+          <div className="section-head"><div><span className="eyebrow">Brand assets</span><h2>Canonical logo and social treatments</h2><p>Normalized treatments cover light, inverse, monochrome and LinkedIn-cover use cases without maintaining scaled duplicates.</p></div></div>
+          <div className="grid"><LogoTreatment treatment="color" /><LogoTreatment treatment="inverse" /><LogoTreatment treatment="mono" /></div>
+          <div className="showcase" style={{ marginTop: '1rem' }}><span className="showcase-label">LinkedIn cover · 4:1 safe composition</span><LinkedInCover /></div>
         </section>
 
         <section className="section" id="dashboard">
